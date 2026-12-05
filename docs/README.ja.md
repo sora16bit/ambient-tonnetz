@@ -16,9 +16,6 @@
 
 [English](../README.md) · 日本語
 
-
-<sub>▶ *クリックでYouTubeのデモを再生*</sub>
-
 ![Ambient Tonnetz — 六角形のTonnetzキーボード、波形スライダー、エフェクト、レイヤーキューがブラウザ上で動作している様子](media/app-preview.png)
 
 <sub>*この六角グリッドはTonnetz（音網）。隣り合う音が協和音程になっているので、近くを押すだけで気持ちよく響きます。左下のレイヤーキューでループを重ね、スライダーで音を作り込む。全てWeb Audio APIで動き、バックエンドはありません。*</sub>

@@ -16,9 +16,6 @@ Press the hex grid and chords *just work*. No music theory, no install, no accou
 
 English · [日本語](docs/README.ja.md)
 
-
-<sub>▶ *Click to watch the demo on YouTube*</sub>
-
 ![Ambient Tonnetz — a hexagonal Tonnetz keyboard with waveform sliders, effect controls, and a layer queue, running in the browser](docs/media/app-preview.png)
 
 <sub>*The hex grid is a Tonnetz: neighbours are musical intervals, so notes that sit next to each other sound good together. Stack loops in the layer queue (bottom-left), shape the sound with the sliders, and the whole thing runs on the Web Audio API with no backend.*</sub>
