@@ -16,7 +16,6 @@
 
 [English](../README.md) · 日本語
 
-[![YouTubeでデモを見る](https://img.youtube.com/vi/gcY16DrP3cQ/maxresdefault.jpg)](https://youtu.be/gcY16DrP3cQ)
 
 <sub>▶ *クリックでYouTubeのデモを再生*</sub>
 

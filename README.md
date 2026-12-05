@@ -16,7 +16,6 @@ Press the hex grid and chords *just work*. No music theory, no install, no accou
 
 English · [日本語](docs/README.ja.md)
 
-[![Watch the demo on YouTube](https://img.youtube.com/vi/gcY16DrP3cQ/maxresdefault.jpg)](https://youtu.be/gcY16DrP3cQ)
 
 <sub>▶ *Click to watch the demo on YouTube*</sub>
 
